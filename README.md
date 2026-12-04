@@ -13,7 +13,7 @@ Web developer based in Georgia, USA. I build fast, mobile-friendly websites and 
 
 ### Featured work
 
-- **GLP Reset** — full-stack web app for a digital nutrition product: landing page and lead capture, checkout with Stripe and Wompi webhooks, gated paid content with access codes, automated emails via daily cron jobs, an admin dashboard, and Spanish/English routes. Built with Next.js 14, TypeScript, Supabase (Postgres + row-level security), Upstash Redis rate limiting and Zod validation. *(Private repo)*
+- **GLP Reset** — full-stack web app for a digital nutrition product: landing page and lead capture, checkout with Stripe and Wompi webhooks, gated paid content with access codes, automated emails via daily cron jobs, an admin dashboard, and Spanish/English routes. Built with Next.js 14, TypeScript, Supabase (Postgres + row-level security), Upstash Redis rate limiting and Zod validation. **Live site: [glpresets.com](https://glpresets.com)**
 
 ### Languages
 
